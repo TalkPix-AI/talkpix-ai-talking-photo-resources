@@ -8,7 +8,7 @@ permalink: /ai-pet-video-prompts/
 
 The dog barista video below, a dog that takes the card, pulls an espresso, laps milk straight from the carton stream and hands over a latte with foam on its nose, is one 30-second render from one pet photo and one text prompt. There is no reference video and no editing. Since people keep asking for the prompt, here it is in full, followed by what makes it hold together and five more AI pet video ideas.
 
-Every example on this page is a real, unedited render from the [TalkPix trend templates](https://www.talkpix.ai/trends). *Disclosure: TalkPix is our product, and the logo on the cafe sign is ours.*
+Every example on this page is a real, unedited render from [TalkPix](https://www.talkpix.ai/trends). *Disclosure: TalkPix is our product, and the logo on the cafe sign is ours.*
 
 ## The Pet Barista video
 
@@ -79,31 +79,31 @@ Long AI videos usually fall apart in the same ways: the animal turns into a diff
 
 <img src="{{ '/images/pets/ai-pet-fast-food-video.gif' | relative_url }}" alt="AI dog fast food video: a dog in a red cap and apron grills a burger patty in a drive-thru kitchen" width="270" height="480" loading="lazy">
 
-The same recipe in a burger drive-thru: your dog or cat in a red cap grills the patty, fries the chips and serves your order. The kitchen sounds are generated too. [Make a pet fast food video](https://www.talkpix.ai/trends/pet-fast-food?utm_source=github&utm_medium=referral&utm_campaign=pet-video-prompts).
+The same recipe in a burger drive-thru: your dog or cat in a red cap grills the patty, fries the chips and serves your order. The kitchen sounds are generated too. Make one on [TalkPix](https://www.talkpix.ai/trends/pet-fast-food?utm_source=github&utm_medium=referral&utm_campaign=pet-video-prompts).
 
 ### Giant Pet Alert
 
 <img src="{{ '/images/pets/ai-giant-pet-alert-video.gif' | relative_url }}" alt="AI giant dog video: a building-sized dog looks over a city street with a helicopter overhead" width="270" height="480" loading="lazy">
 
-Phone footage from downtown: your pet is taller than the buildings, people run and helicopters circle. Add a city name and it walks through that city. [Make a giant pet video](https://www.talkpix.ai/trends/giant-pet-alert?utm_source=github&utm_medium=referral&utm_campaign=pet-video-prompts).
+Phone footage from downtown: your pet is taller than the buildings, people run and helicopters circle. Add a city name and it walks through that city. Make one on [TalkPix](https://www.talkpix.ai/trends/giant-pet-alert?utm_source=github&utm_medium=referral&utm_campaign=pet-video-prompts).
 
 ### Pet Takes My Job
 
 <img src="{{ '/images/pets/ai-pet-takes-my-job-video.gif' | relative_url }}" alt="AI dog office video: a dog in a shirt and tie types on a laptop at an office desk" width="270" height="480" loading="lazy">
 
-Your pet in a tiny tie runs the meeting, answers the phone and gets the promotion while you nap. Keyboard taps, applause and one snore, all generated. [Make a pet office video](https://www.talkpix.ai/trends/pet-takes-my-job?utm_source=github&utm_medium=referral&utm_campaign=pet-video-prompts).
+Your pet in a tiny tie runs the meeting, answers the phone and gets the promotion while you nap. Keyboard taps, applause and one snore, all generated. Make one on [TalkPix](https://www.talkpix.ai/trends/pet-takes-my-job?utm_source=github&utm_medium=referral&utm_campaign=pet-video-prompts).
 
 ### Colossal Companion
 
 <img src="{{ '/images/pets/ai-colossal-companion-video.gif' | relative_url }}" alt="AI giant pet cave video: a colossal dog's face looms over a small figure in a dark cave" width="270" height="480" loading="lazy">
 
-In a dark cave, your pet rises as a colossal beast, and one word from you turns the threat into loyalty. The dog stays a dog, just enormous. [Make a colossal pet video](https://www.talkpix.ai/trends/colossal-companion?utm_source=github&utm_medium=referral&utm_campaign=pet-video-prompts).
+In a dark cave, your pet rises as a colossal beast, and one word from you turns the threat into loyalty. The dog stays a dog, just enormous. Make one on [TalkPix](https://www.talkpix.ai/trends/colossal-companion?utm_source=github&utm_medium=referral&utm_campaign=pet-video-prompts).
 
 ### Moonwalk With My Pet
 
 <img src="{{ '/images/pets/ai-pet-moonwalk-video.gif' | relative_url }}" alt="AI pet moon landing video: paw prints on the Moon and a dog in a spacesuit next to its owner" width="480" height="270" loading="lazy">
 
-You and your pet in spacesuits on the Moon: the hatch, the first bounce, the paw prints, the flag and the Earth rising. Radio beeps, helmet breathing and music are generated. [Make a pet moonwalk video](https://www.talkpix.ai/trends/pet-moonwalk?utm_source=github&utm_medium=referral&utm_campaign=pet-video-prompts).
+You and your pet in spacesuits on the Moon: the hatch, the first bounce, the paw prints, the flag and the Earth rising. Radio beeps, helmet breathing and music are generated. Make one on [TalkPix](https://www.talkpix.ai/trends/pet-moonwalk?utm_source=github&utm_medium=referral&utm_campaign=pet-video-prompts).
 
 ## Photos that work for pet videos
 
@@ -114,6 +114,6 @@ You and your pet in spacesuits on the Moon: the hatch, the first bounce, the paw
 
 ## What it costs
 
-Credits come in one-time packs from $5. They never expire and no subscription is required. A render that fails returns its credits. Every pet template, with its real example and price, is on the [AI video trend templates page](https://www.talkpix.ai/trends?utm_source=github&utm_medium=referral&utm_campaign=pet-video-prompts).
+Credits come in one-time packs from $5. They never expire and no subscription is required. A render that fails returns its credits. Every pet template, with its real example and price, is on [talkpix.ai](https://www.talkpix.ai/trends?utm_source=github&utm_medium=referral&utm_campaign=pet-video-prompts).
 
 [Back to all TalkPix resources]({{ '/' | relative_url }})
